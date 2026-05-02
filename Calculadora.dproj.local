@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/22 22:13:12.000.575,=C:\Users\gabri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/04/22 22:39:23.000.329,C:\Users\gabri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=G:\Meu Drive\Delphi\Projetos\Calculadora\fCalculadora.pas</Transaction>
+    <Transaction>2026/04/22 22:39:23.000.329,C:\Users\gabri\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=G:\Meu Drive\Delphi\Projetos\Calculadora\fCalculadora.dfm</Transaction>
+    <Transaction>2026/04/22 22:39:44.000.086,C:\Users\gabri\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=G:\Meu Drive\Delphi\Projetos\Calculadora\Calculadora.dproj</Transaction>
+    <Transaction>2026/04/22 22:43:13.000.565,=G:\Meu Drive\Delphi\Projetos\Calculadora\Unit1.pas</Transaction>
+    <Transaction>2026/04/22 22:43:26.000.880,G:\Meu Drive\Delphi\Projetos\Calculadora\Unit1.pas=G:\Meu Drive\Delphi\Projetos\Calculadora\Calculos.pas</Transaction>
+  </Transactions>
+</BorlandProject>
